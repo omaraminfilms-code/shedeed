@@ -11,7 +11,7 @@
   "fullscreen",
   "standalone"
  ],
- "orientation": "any",
+ "orientation": "landscape",
  "background_color": "#430808",
  "theme_color": "#430808",
  "categories": [
