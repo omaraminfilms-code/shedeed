@@ -1,6 +1,6 @@
 {
  "fb": "https://www.facebook.com/CaptainShedeed",
- "api": "",
- "must": true,
+ "api": "https://script.google.com/macros/s/AKfycbyma26KroDmN3Pf71rD95v4yo0BALpOuuHp0PjfxGSrnyoDLGN5K0Vc4lddITXSpHRX/exec",
+ "must": false,
  "mail": ""
 }
